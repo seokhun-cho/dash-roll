@@ -69,10 +69,14 @@ def universe():
             df = df.sort_values(mc, ascending=False)
             df = df[~df['Name'].str.contains(r'(우|우B|우C|\(전환\))$', regex=True)]
             df = df[df[cc].astype(str).str.endswith('0')]
+            df = df[pd.to_numeric(df[mc], errors='coerce') > 0]
             kr = [[str(r[cc]).zfill(6), str(r['Name'])] for _, r in df.head(100).iterrows()]
-            if len(kr) >= 90:
+            top10 = [c for c, _ in kr[:10]]
+            if len(kr) >= 90 and '005930' in top10 and '000660' in top10:
                 u['KR'] = kr
                 log('KR universe from KRX', len(kr))
+            else:
+                log('KR universe from KRX failed sanity check, using saved list', top10)
     except Exception as e:
         log('KR universe refresh failed, using saved list:', e)
     return u
@@ -81,11 +85,14 @@ def universe():
 # ---------------------------------------------------------------- 가격
 def download(tickers, period, interval):
     out = {}
+    days = {'2y': 760, '6y': 2200, '4y': 1480}[period]
+    end = (dt.datetime.utcnow() + dt.timedelta(days=2)).strftime('%Y-%m-%d')
+    start = (dt.datetime.utcnow() - dt.timedelta(days=days)).strftime('%Y-%m-%d')
     for i in range(0, len(tickers), 40):
         chunk = tickers[i:i + 40]
         for attempt in range(3):
             try:
-                df = yf.download(chunk, period=period, interval=interval, auto_adjust=True, group_by='ticker',
+                df = yf.download(chunk, start=start, end=end, interval=interval, auto_adjust=True, group_by='ticker',
                                  progress=False, threads=True)
                 break
             except Exception as e:
@@ -103,6 +110,18 @@ def download(tickers, period, interval):
                 pass
         time.sleep(2)
     return out
+
+
+def drop_unfinished(d, kr):
+    """장중에 돌리면 오늘 봉이 미완성 — 장 마감 전이면 오늘 봉을 뺀다"""
+    if d is None or not len(d):
+        return d
+    now = dt.datetime.utcnow() + dt.timedelta(hours=9 if kr else -5)
+    last = pd.Timestamp(d.index[-1]).date()
+    close_h = 15.6 if kr else 16.3
+    if last == now.date() and now.hour + now.minute / 60 < close_h:
+        return d.iloc[:-1]
+    return d
 
 
 def tech(d, m):
@@ -213,7 +232,23 @@ def fund(t, kr, close):
             pass
         f['fin'] = int(f['debt'] is not None and f['debt'] > 400)
         eps = info.get('trailingEps')
-        f['per'] = rnd(close / eps) if eps else None
+        if not eps:
+            qe = row_of(q, ['Diluted EPS', 'Basic EPS'])
+            if qe is not None:
+                ev = [float(x) for x in qe.values[:4] if x is not None and not pd.isna(x)]
+                if len(ev) == 4:
+                    eps = sum(ev)
+        if not eps:
+            ni = row_of(q, ['Net Income Common Stockholders', 'Net Income'])
+            sh = info.get('sharesOutstanding')
+            if ni is not None and sh:
+                nv = [float(x) for x in ni.values[:4] if x is not None and not pd.isna(x)]
+                if len(nv) == 4:
+                    eps = sum(nv) / sh
+        if not eps and info.get('trailingPE'):
+            f['per'] = rnd(info.get('trailingPE'))
+        else:
+            f['per'] = rnd(close / eps) if eps else None
     else:
         de = info.get('debtToEquity')
         f['debt'] = rnd(de) if de is not None else None
@@ -287,6 +322,7 @@ def run_market(mkt, lst, extra_codes):
         if t not in D:
             log('no price', t)
             continue
+        D[t] = drop_unfinished(D[t], kr)
         res = tech(D[t], M.get(t))
         if not res:
             log('too short', t)

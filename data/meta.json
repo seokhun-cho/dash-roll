@@ -1,29 +1,66 @@
 {
  "ok": true,
- "at": "2026-12-03T02:23:40.793709Z",
+ "at": "2026-12-03T22:40:41.293431Z",
  "source": "Yahoo Finance (yfinance 1.8.0)",
  "summary": {
   "KR": {
-   "n": 99,
-   "median_r6m": -15.4,
+   "n": 101,
+   "median_r6m": -29.9,
    "count": {
-    "제외": 88,
-    "상승추세": 2,
-    "관찰": 9
+    "제외": 86,
+    "관찰": 9,
+    "초입": 2,
+    "상승추세": 4
    },
    "list": [
     {
-     "code": "012030",
-     "name": "DB",
+     "code": "008930",
+     "name": "한미사이언스",
+     "stage": "초입",
+     "grade": "A",
+     "tN": 7,
+     "fN": 5,
+     "why": ""
+    },
+    {
+     "code": "138040",
+     "name": "메리츠금융지주",
+     "stage": "초입",
+     "grade": "B",
+     "tN": 7,
+     "fN": 3,
+     "why": ""
+    },
+    {
+     "code": "028050",
+     "name": "삼성E&A",
+     "stage": "상승추세",
+     "grade": "A",
+     "tN": 7,
+     "fN": 5,
+     "why": "50일선 대비 +16% 과열"
+    },
+    {
+     "code": "000500",
+     "name": "가온전선",
      "stage": "상승추세",
      "grade": "B",
      "tN": 7,
      "fN": 3,
-     "why": "50일선 대비 +16% 과열"
+     "why": ""
     },
     {
-     "code": "001940",
-     "name": "KISCO홀딩스",
+     "code": "180640",
+     "name": "한진칼",
+     "stage": "상승추세",
+     "grade": "C",
+     "tN": 7,
+     "fN": 2,
+     "why": "50일선 대비 +54% 과열"
+    },
+    {
+     "code": "003490",
+     "name": "대한항공",
      "stage": "상승추세",
      "grade": "C",
      "tN": 7,
@@ -31,13 +68,13 @@
      "why": ""
     },
     {
-     "code": "092230",
-     "name": "KPX홀딩스",
+     "code": "021240",
+     "name": "코웨이",
      "stage": "관찰",
      "grade": "A",
-     "tN": 5,
-     "fN": 4,
-     "why": "미충족: p50,lo30"
+     "tN": 6,
+     "fN": 5,
+     "why": "미충족: p50"
     },
     {
      "code": "033780",
@@ -45,12 +82,48 @@
      "stage": "관찰",
      "grade": "A",
      "tN": 5,
-     "fN": 4,
+     "fN": 5,
      "why": "미충족: p50,lo30"
     },
     {
-     "code": "294870",
-     "name": "IPARK현대산업개발",
+     "code": "003230",
+     "name": "삼양식품",
+     "stage": "관찰",
+     "grade": "A",
+     "tN": 5,
+     "fN": 5,
+     "why": "미충족: a50_150,lo30"
+    },
+    {
+     "code": "068270",
+     "name": "셀트리온",
+     "stage": "관찰",
+     "grade": "A",
+     "tN": 6,
+     "fN": 4,
+     "why": "미충족: a150_200"
+    },
+    {
+     "code": "128940",
+     "name": "한미약품",
+     "stage": "관찰",
+     "grade": "A",
+     "tN": 5,
+     "fN": 4,
+     "why": "미충족: a150_200,up200"
+    },
+    {
+     "code": "011200",
+     "name": "HMM",
+     "stage": "관찰",
+     "grade": "B",
+     "tN": 6,
+     "fN": 3,
+     "why": "미충족: lo30"
+    },
+    {
+     "code": "090430",
+     "name": "아모레퍼시픽",
      "stage": "관찰",
      "grade": "B",
      "tN": 6,
@@ -58,69 +131,33 @@
      "why": "미충족: a150_200"
     },
     {
-     "code": "069730",
-     "name": "DSR제강",
-     "stage": "관찰",
-     "grade": "B",
-     "tN": 5,
-     "fN": 3,
-     "why": "미충족: p50,a50_150"
-    },
-    {
-     "code": "093050",
-     "name": "LF",
-     "stage": "관찰",
-     "grade": "B",
-     "tN": 5,
-     "fN": 3,
-     "why": "미충족: a50_150,a150_200"
-    },
-    {
-     "code": "011200",
-     "name": "HMM",
-     "stage": "관찰",
-     "grade": "C",
-     "tN": 6,
-     "fN": 2,
-     "why": "미충족: lo30"
-    },
-    {
      "code": "005830",
      "name": "DB손해보험",
      "stage": "관찰",
-     "grade": "C",
+     "grade": "B",
      "tN": 5,
-     "fN": 2,
+     "fN": 3,
      "why": "미충족: p50,a150_200"
     },
     {
-     "code": "025000",
-     "name": "KPX케미칼",
+     "code": "086790",
+     "name": "하나금융지주",
      "stage": "관찰",
      "grade": "C",
      "tN": 5,
      "fN": 2,
-     "why": "미충족: p50,lo30"
-    },
-    {
-     "code": "006360",
-     "name": "GS건설",
-     "stage": "관찰",
-     "grade": "C",
-     "tN": 5,
-     "fN": 1,
-     "why": "미충족: a50_150,hi25"
+     "why": "미충족: p50,a50_150"
     }
    ],
    "asof": "2026-12-03"
   },
   "US": {
    "n": 100,
-   "median_r6m": -2.8,
+   "median_r6m": -1.3,
    "count": {
-    "상승추세": 13,
+    "상승추세": 16,
     "제외": 63,
-    "관찰": 19,
+    "관찰": 16,
     "초입": 5
    },
    "list": [
@@ -170,8 +207,17 @@
      "why": ""
     },
     {
-     "code": "AMZN",
-     "name": "Amazon",
+     "code": "FTNT",
+     "name": "Fortinet",
+     "stage": "상승추세",
+     "grade": "A",
+     "tN": 7,
+     "fN": 5,
+     "why": ""
+    },
+    {
+     "code": "ABNB",
+     "name": "Airbnb",
      "stage": "상승추세",
      "grade": "A",
      "tN": 7,
@@ -206,17 +252,17 @@
      "why": ""
     },
     {
-     "code": "CSX",
-     "name": "CSX",
+     "code": "REGN",
+     "name": "Regeneron",
      "stage": "상승추세",
      "grade": "A",
      "tN": 7,
      "fN": 4,
-     "why": ""
+     "why": "50일선 대비 +16% 과열"
     },
     {
-     "code": "ABNB",
-     "name": "Airbnb",
+     "code": "CSX",
+     "name": "CSX",
      "stage": "상승추세",
      "grade": "A",
      "tN": 7,
@@ -233,8 +279,17 @@
      "why": ""
     },
     {
-     "code": "MAR",
-     "name": "Marriott",
+     "code": "KDP",
+     "name": "Keurig Dr Pepper",
+     "stage": "상승추세",
+     "grade": "A",
+     "tN": 7,
+     "fN": 4,
+     "why": ""
+    },
+    {
+     "code": "AMZN",
+     "name": "Amazon",
      "stage": "상승추세",
      "grade": "B",
      "tN": 7,
@@ -251,17 +306,26 @@
      "why": ""
     },
     {
-     "code": "KDP",
-     "name": "Keurig Dr Pepper",
+     "code": "MAR",
+     "name": "Marriott",
      "stage": "상승추세",
-     "grade": "B",
+     "grade": "C",
      "tN": 7,
-     "fN": 3,
+     "fN": 2,
      "why": ""
     },
     {
      "code": "PANW",
      "name": "Palo Alto Networks",
+     "stage": "상승추세",
+     "grade": "C",
+     "tN": 7,
+     "fN": 1,
+     "why": "50일선 대비 +25% 과열"
+    },
+    {
+     "code": "CRWD",
+     "name": "CrowdStrike",
      "stage": "상승추세",
      "grade": "C",
      "tN": 7,
@@ -305,13 +369,22 @@
      "why": "미충족: p50"
     },
     {
-     "code": "ADSK",
-     "name": "Autodesk",
+     "code": "TXN",
+     "name": "Texas Instruments",
      "stage": "관찰",
      "grade": "A",
      "tN": 6,
      "fN": 5,
-     "why": "미충족: a150_200"
+     "why": "미충족: rs"
+    },
+    {
+     "code": "SHOP",
+     "name": "Shopify",
+     "stage": "관찰",
+     "grade": "A",
+     "tN": 6,
+     "fN": 5,
+     "why": "미충족: p50"
     },
     {
      "code": "GEHC",
@@ -323,17 +396,26 @@
      "why": "미충족: a150_200"
     },
     {
-     "code": "FTNT",
-     "name": "Fortinet",
+     "code": "CSCO",
+     "name": "Cisco",
      "stage": "관찰",
      "grade": "A",
      "tN": 5,
      "fN": 5,
-     "why": "미충족: p50,hi25"
+     "why": "미충족: a50_150,rs"
     },
     {
      "code": "NXPI",
      "name": "NXP",
+     "stage": "관찰",
+     "grade": "A",
+     "tN": 5,
+     "fN": 5,
+     "why": "미충족: a50_150,rs"
+    },
+    {
+     "code": "MPWR",
+     "name": "Monolithic Power",
      "stage": "관찰",
      "grade": "A",
      "tN": 5,
@@ -350,33 +432,6 @@
      "why": "미충족: a150_200"
     },
     {
-     "code": "TXN",
-     "name": "Texas Instruments",
-     "stage": "관찰",
-     "grade": "A",
-     "tN": 6,
-     "fN": 4,
-     "why": "미충족: rs"
-    },
-    {
-     "code": "SHOP",
-     "name": "Shopify",
-     "stage": "관찰",
-     "grade": "A",
-     "tN": 6,
-     "fN": 4,
-     "why": "미충족: p50"
-    },
-    {
-     "code": "REGN",
-     "name": "Regeneron",
-     "stage": "관찰",
-     "grade": "A",
-     "tN": 6,
-     "fN": 4,
-     "why": "미충족: a150_200"
-    },
-    {
      "code": "IDXX",
      "name": "IDEXX",
      "stage": "관찰",
@@ -384,15 +439,6 @@
      "tN": 6,
      "fN": 4,
      "why": "미충족: a150_200"
-    },
-    {
-     "code": "WMT",
-     "name": "Walmart",
-     "stage": "관찰",
-     "grade": "A",
-     "tN": 5,
-     "fN": 4,
-     "why": "미충족: a150_200,lo30"
     },
     {
      "code": "ADI",
@@ -404,31 +450,31 @@
      "why": "미충족: p50,rs"
     },
     {
-     "code": "MPWR",
-     "name": "Monolithic Power",
-     "stage": "관찰",
-     "grade": "A",
-     "tN": 5,
-     "fN": 4,
-     "why": "미충족: a50_150,rs"
-    },
-    {
      "code": "VRTX",
      "name": "Vertex",
      "stage": "관찰",
      "grade": "B",
-     "tN": 5,
+     "tN": 6,
      "fN": 3,
-     "why": "미충족: p50,lo30"
+     "why": "미충족: lo30"
     },
     {
-     "code": "CRWD",
-     "name": "CrowdStrike",
+     "code": "WMT",
+     "name": "Walmart",
+     "stage": "관찰",
+     "grade": "C",
+     "tN": 5,
+     "fN": 2,
+     "why": "미충족: a150_200,lo30"
+    },
+    {
+     "code": "SBUX",
+     "name": "Starbucks",
      "stage": "관찰",
      "grade": "C",
      "tN": 6,
      "fN": 1,
-     "why": "미충족: p50"
+     "why": "미충족: a50_150"
     },
     {
      "code": "TSLA",
@@ -446,30 +492,21 @@
      "grade": "C",
      "tN": 5,
      "fN": 1,
-     "why": "미충족: a50_150,up200"
-    },
-    {
-     "code": "SBUX",
-     "name": "Starbucks",
-     "stage": "관찰",
-     "grade": "C",
-     "tN": 6,
-     "fN": 0,
-     "why": "미충족: a50_150"
+     "why": "미충족: a50_150,lo30"
     }
    ],
-   "asof": "2026-12-01"
+   "asof": "2026-12-03"
   }
  },
  "log": [
-  "KR universe from KRX 100",
-  "KR tickers 100",
-  "KR 0 / 100",
-  "KR 20 / 100",
-  "no price 155660.KS",
-  "KR 40 / 100",
-  "KR 60 / 100",
-  "KR 80 / 100",
+  "KR universe from KRX failed sanity check, using saved list []",
+  "KR tickers 101",
+  "KR 0 / 101",
+  "KR 20 / 101",
+  "KR 40 / 101",
+  "KR 60 / 101",
+  "KR 80 / 101",
+  "KR 100 / 101",
   "US tickers 100",
   "US 0 / 100",
   "US 20 / 100",

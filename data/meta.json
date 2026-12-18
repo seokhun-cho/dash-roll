@@ -1,18 +1,18 @@
 {
  "ok": true,
  "version": 2,
- "at": "2026-12-17T22:07:53.162866Z",
- "source": "Yahoo Finance (yfinance 1.8.0)",
+ "at": "2026-12-18T22:05:13.369149Z",
+ "source": "Yahoo Finance (yfinance 1.9.0)",
  "summary": {
   "KOSPI": {
    "label": "코스피100",
-   "n": 100,
-   "median_r6m": -27.2,
+   "n": 99,
+   "median_r6m": -27.0,
    "count": {
-    "제외": 79,
-    "턴어라운드": 9,
-    "관찰": 9,
-    "상승추세": 3
+    "제외": 77,
+    "관찰": 10,
+    "턴어라운드": 10,
+    "상승추세": 2
    },
    "list": [
     {
@@ -32,19 +32,11 @@
      "tN": 7
     },
     {
-     "code": "018260",
-     "name": "삼성에스디에스",
-     "stage": "상승추세",
-     "grade": "C",
-     "track": "대형",
-     "tN": 7
-    },
-    {
-     "code": "278470",
-     "name": "에이피알",
+     "code": "086280",
+     "name": "현대글로비스",
      "stage": "턴어라운드",
      "grade": "A",
-     "track": "성장",
+     "track": "대형",
      "tN": 4
     },
     {
@@ -64,11 +56,11 @@
      "tN": 4
     },
     {
-     "code": "086280",
-     "name": "현대글로비스",
+     "code": "278470",
+     "name": "에이피알",
      "stage": "턴어라운드",
      "grade": "A",
-     "track": "대형",
+     "track": "성장",
      "tN": 3
     },
     {
@@ -80,24 +72,8 @@
      "tN": 3
     },
     {
-     "code": "207940",
-     "name": "삼성바이오로직스",
-     "stage": "턴어라운드",
-     "grade": "A",
-     "track": "대형",
-     "tN": 2
-    },
-    {
      "code": "267260",
      "name": "HD현대일렉트릭",
-     "stage": "턴어라운드",
-     "grade": "A",
-     "track": "대형",
-     "tN": 2
-    },
-    {
-     "code": "259960",
-     "name": "크래프톤",
      "stage": "턴어라운드",
      "grade": "A",
      "track": "대형",
@@ -110,6 +86,38 @@
      "grade": "A",
      "track": "금융",
      "tN": 2
+    },
+    {
+     "code": "029780",
+     "name": "삼성카드",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "금융",
+     "tN": 2
+    },
+    {
+     "code": "062040",
+     "name": "산일전기",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "성장",
+     "tN": 2
+    },
+    {
+     "code": "016360",
+     "name": "삼성증권",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "금융",
+     "tN": 1
+    },
+    {
+     "code": "000810",
+     "name": "삼성화재",
+     "stage": "관찰",
+     "grade": "A",
+     "track": "금융",
+     "tN": 5
     },
     {
      "code": "138040",
@@ -136,14 +144,6 @@
      "tN": 5
     },
     {
-     "code": "068270",
-     "name": "셀트리온",
-     "stage": "관찰",
-     "grade": "B",
-     "track": "대형",
-     "tN": 6
-    },
-    {
      "code": "003490",
      "name": "대한항공",
      "stage": "관찰",
@@ -160,11 +160,11 @@
      "tN": 6
     },
     {
-     "code": "443060",
-     "name": "HD현대마린솔루션",
+     "code": "068270",
+     "name": "셀트리온",
      "stage": "관찰",
      "grade": "B",
-     "track": "성장",
+     "track": "대형",
      "tN": 5
     },
     {
@@ -176,6 +176,14 @@
      "tN": 5
     },
     {
+     "code": "018260",
+     "name": "삼성에스디에스",
+     "stage": "관찰",
+     "grade": "C",
+     "track": "대형",
+     "tN": 6
+    },
+    {
      "code": "011200",
      "name": "HMM",
      "stage": "관찰",
@@ -185,22 +193,22 @@
     }
    ],
    "grades": {
-    "B": 35,
+    "B": 34,
     "A": 26,
     "C": 38,
     "판단불가": 1
    },
-   "asof": "2026-12-17"
+   "asof": "2026-12-18"
   },
   "KOSDAQ": {
    "label": "코스닥150",
    "n": 148,
-   "median_r6m": -21.4,
+   "median_r6m": -22.2,
    "count": {
-    "제외": 134,
-    "상승추세": 6,
-    "관찰": 5,
-    "턴어라운드": 2,
+    "제외": 131,
+    "상승추세": 5,
+    "관찰": 7,
+    "턴어라운드": 4,
     "초입": 1
    },
    "list": [
@@ -221,10 +229,10 @@
      "tN": 7
     },
     {
-     "code": "241710",
-     "name": "코스메카코리아",
+     "code": "263860",
+     "name": "지니언스",
      "stage": "상승추세",
-     "grade": "B",
+     "grade": "A",
      "track": "성장",
      "tN": 7
     },
@@ -237,14 +245,6 @@
      "tN": 7
     },
     {
-     "code": "092870",
-     "name": "엑시콘",
-     "stage": "상승추세",
-     "grade": "C",
-     "track": "성장",
-     "tN": 7
-    },
-    {
      "code": "356680",
      "name": "엑스게이트",
      "stage": "상승추세",
@@ -253,8 +253,8 @@
      "tN": 7
     },
     {
-     "code": "290550",
-     "name": "디케이티",
+     "code": "092870",
+     "name": "엑시콘",
      "stage": "상승추세",
      "grade": "C",
      "track": "성장",
@@ -267,6 +267,22 @@
      "grade": "A",
      "track": "성장",
      "tN": 4
+    },
+    {
+     "code": "347850",
+     "name": "디앤디파마텍",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "성장",
+     "tN": 2
+    },
+    {
+     "code": "458870",
+     "name": "씨어스",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "성장",
+     "tN": 2
     },
     {
      "code": "214150",
@@ -285,8 +301,8 @@
      "tN": 5
     },
     {
-     "code": "356860",
-     "name": "티엘비",
+     "code": "241710",
+     "name": "코스메카코리아",
      "stage": "관찰",
      "grade": "B",
      "track": "성장",
@@ -315,25 +331,41 @@
      "grade": "C",
      "track": "성장",
      "tN": 6
+    },
+    {
+     "code": "204270",
+     "name": "제이앤티씨",
+     "stage": "관찰",
+     "grade": "C",
+     "track": "성장",
+     "tN": 5
+    },
+    {
+     "code": "122640",
+     "name": "예스티",
+     "stage": "관찰",
+     "grade": "C",
+     "track": "성장",
+     "tN": 5
     }
    ],
    "grades": {
-    "C": 74,
-    "B": 55,
-    "A": 19
+    "C": 75,
+    "B": 52,
+    "A": 21
    },
-   "asof": "2026-12-17"
+   "asof": "2026-12-18"
   },
   "NDX": {
    "label": "나스닥100",
    "n": 100,
-   "median_r6m": -2.0,
+   "median_r6m": -0.2,
    "count": {
-    "관찰": 26,
-    "제외": 56,
-    "초입": 5,
+    "관찰": 27,
+    "제외": 51,
+    "초입": 6,
     "상승추세": 8,
-    "턴어라운드": 5
+    "턴어라운드": 8
    },
    "list": [
     {
@@ -373,6 +405,14 @@
      "name": "Shopify",
      "stage": "초입",
      "grade": "B",
+     "track": "대형",
+     "tN": 7
+    },
+    {
+     "code": "ROP",
+     "name": "Roper",
+     "stage": "초입",
+     "grade": "C",
      "track": "대형",
      "tN": 7
     },
@@ -449,6 +489,14 @@
      "tN": 4
     },
     {
+     "code": "ARM",
+     "name": "Arm",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "성장",
+     "tN": 4
+    },
+    {
      "code": "ALAB",
      "name": "Astera Labs",
      "stage": "턴어라운드",
@@ -470,6 +518,22 @@
      "stage": "턴어라운드",
      "grade": "A",
      "track": "대형",
+     "tN": 3
+    },
+    {
+     "code": "KLAC",
+     "name": "KLA",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "대형",
+     "tN": 2
+    },
+    {
+     "code": "HON",
+     "name": "Honeywell",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "대형",
      "tN": 2
     },
     {
@@ -483,6 +547,14 @@
     {
      "code": "AAPL",
      "name": "Apple",
+     "stage": "관찰",
+     "grade": "A",
+     "track": "대형",
+     "tN": 6
+    },
+    {
+     "code": "MSFT",
+     "name": "Microsoft",
      "stage": "관찰",
      "grade": "A",
      "track": "대형",
@@ -553,8 +625,16 @@
      "tN": 6
     },
     {
-     "code": "MSFT",
-     "name": "Microsoft",
+     "code": "AVGO",
+     "name": "Broadcom",
+     "stage": "관찰",
+     "grade": "A",
+     "track": "대형",
+     "tN": 5
+    },
+    {
+     "code": "COST",
+     "name": "Costco",
      "stage": "관찰",
      "grade": "A",
      "track": "대형",
@@ -601,16 +681,16 @@
      "tN": 5
     },
     {
-     "code": "AVGO",
-     "name": "Broadcom",
+     "code": "VRTX",
+     "name": "Vertex",
      "stage": "관찰",
      "grade": "B",
      "track": "대형",
      "tN": 5
     },
     {
-     "code": "VRTX",
-     "name": "Vertex",
+     "code": "SNPS",
+     "name": "Synopsys",
      "stage": "관찰",
      "grade": "B",
      "track": "대형",
@@ -633,16 +713,16 @@
      "tN": 5
     },
     {
-     "code": "CSX",
-     "name": "CSX",
+     "code": "SBUX",
+     "name": "Starbucks",
      "stage": "관찰",
      "grade": "C",
      "track": "대형",
      "tN": 6
     },
     {
-     "code": "ROP",
-     "name": "Roper",
+     "code": "CSX",
+     "name": "CSX",
      "stage": "관찰",
      "grade": "C",
      "track": "대형",
@@ -657,8 +737,8 @@
      "tN": 6
     },
     {
-     "code": "SBUX",
-     "name": "Starbucks",
+     "code": "CMCSA",
+     "name": "Comcast",
      "stage": "관찰",
      "grade": "C",
      "track": "대형",
@@ -667,14 +747,6 @@
     {
      "code": "MDLZ",
      "name": "Mondelez",
-     "stage": "관찰",
-     "grade": "C",
-     "track": "대형",
-     "tN": 5
-    },
-    {
-     "code": "SNPS",
-     "name": "Synopsys",
      "stage": "관찰",
      "grade": "C",
      "track": "대형",
@@ -690,21 +762,21 @@
     }
    ],
    "grades": {
-    "A": 37,
-    "B": 38,
-    "C": 25
+    "A": 38,
+    "B": 39,
+    "C": 23
    },
-   "asof": "2026-12-17"
+   "asof": "2026-12-18"
   },
   "NGX": {
    "label": "넥스트제너레이션100",
    "n": 98,
-   "median_r6m": 4.8,
+   "median_r6m": 5.2,
    "count": {
-    "제외": 51,
-    "초입": 11,
-    "관찰": 18,
-    "상승추세": 15,
+    "제외": 50,
+    "초입": 10,
+    "관찰": 19,
+    "상승추세": 16,
     "턴어라운드": 3
    },
    "list": [
@@ -735,14 +807,6 @@
     {
      "code": "ONC",
      "name": "BeOne Medicines Ltd. American Depositary",
-     "stage": "초입",
-     "grade": "B",
-     "track": "대형",
-     "tN": 7
-    },
-    {
-     "code": "ZS",
-     "name": "Zscaler Inc.",
      "stage": "초입",
      "grade": "B",
      "track": "대형",
@@ -813,6 +877,14 @@
      "tN": 7
     },
     {
+     "code": "NDSN",
+     "name": "Nordson Corporation",
+     "stage": "상승추세",
+     "grade": "A",
+     "track": "대형",
+     "tN": 7
+    },
+    {
      "code": "ARGX",
      "name": "argenx SE American Depositary Shares",
      "stage": "상승추세",
@@ -821,16 +893,8 @@
      "tN": 7
     },
     {
-     "code": "BIIB",
-     "name": "Biogen Inc.",
-     "stage": "상승추세",
-     "grade": "B",
-     "track": "대형",
-     "tN": 7
-    },
-    {
-     "code": "RPRX",
-     "name": "Royalty Pharma plc ",
+     "code": "ZS",
+     "name": "Zscaler Inc.",
      "stage": "상승추세",
      "grade": "B",
      "track": "대형",
@@ -861,18 +925,26 @@
      "tN": 7
     },
     {
-     "code": "INCY",
-     "name": "Incyte Corp.",
+     "code": "ASND",
+     "name": "Ascendis Pharma A/S Ordinary Share",
      "stage": "상승추세",
      "grade": "B",
      "track": "대형",
      "tN": 7
     },
     {
-     "code": "ASND",
-     "name": "Ascendis Pharma A/S Ordinary Share",
+     "code": "BIIB",
+     "name": "Biogen Inc.",
      "stage": "상승추세",
-     "grade": "B",
+     "grade": "C",
+     "track": "대형",
+     "tN": 7
+    },
+    {
+     "code": "ILMN",
+     "name": "Illumina Inc.",
+     "stage": "상승추세",
+     "grade": "C",
      "track": "대형",
      "tN": 7
     },
@@ -941,6 +1013,14 @@
      "tN": 1
     },
     {
+     "code": "ULTA",
+     "name": "Ulta Beauty Inc.",
+     "stage": "관찰",
+     "grade": "A",
+     "track": "대형",
+     "tN": 6
+    },
+    {
      "code": "FFIV",
      "name": "F5 Inc.",
      "stage": "관찰",
@@ -949,12 +1029,12 @@
      "tN": 6
     },
     {
-     "code": "NDSN",
-     "name": "Nordson Corporation",
+     "code": "EBAY",
+     "name": "eBay Inc.",
      "stage": "관찰",
      "grade": "A",
      "track": "대형",
-     "tN": 6
+     "tN": 5
     },
     {
      "code": "ESLT",
@@ -965,12 +1045,20 @@
      "tN": 5
     },
     {
-     "code": "ULTA",
-     "name": "Ulta Beauty Inc.",
+     "code": "RPRX",
+     "name": "Royalty Pharma plc ",
      "stage": "관찰",
-     "grade": "A",
+     "grade": "B",
      "track": "대형",
-     "tN": 5
+     "tN": 6
+    },
+    {
+     "code": "INCY",
+     "name": "Incyte Corp.",
+     "stage": "관찰",
+     "grade": "B",
+     "track": "대형",
+     "tN": 6
     },
     {
      "code": "NTRA",
@@ -987,6 +1075,14 @@
      "grade": "B",
      "track": "대형",
      "tN": 5
+    },
+    {
+     "code": "GM",
+     "name": "General Motors Company",
+     "stage": "관찰",
+     "grade": "C",
+     "track": "대형",
+     "tN": 6
     },
     {
      "code": "STRC",
@@ -1045,14 +1141,6 @@
      "tN": 5
     },
     {
-     "code": "GM",
-     "name": "General Motors Company",
-     "stage": "관찰",
-     "grade": "C",
-     "track": "대형",
-     "tN": 5
-    },
-    {
      "code": "MDLN",
      "name": "Medline Inc. Class A",
      "stage": "관찰",
@@ -1075,14 +1163,6 @@
      "grade": "C",
      "track": "성장",
      "tN": 5
-    },
-    {
-     "code": "ILMN",
-     "name": "Illumina Inc.",
-     "stage": "관찰",
-     "grade": "C",
-     "track": "대형",
-     "tN": 5
     }
    ],
    "grades": {
@@ -1090,7 +1170,7 @@
     "B": 34,
     "C": 44
    },
-   "asof": "2026-12-17"
+   "asof": "2026-12-18"
   }
  },
  "leaders": [
@@ -1099,24 +1179,24 @@
    "type": "meta",
    "peak": "2026-06-22",
    "bottom": "2026-11-25",
-   "idxDd": -44.7,
-   "idxUp": 7.3,
+   "idxDd": -43.5,
+   "idxUp": 9.7,
    "verdict": "교체 진행",
    "k": 0,
-   "nNewHigh": 9,
-   "nhOutsideOld": 9
+   "nNewHigh": 10,
+   "nhOutsideOld": 10
   },
   {
    "region": "US",
    "type": "meta",
    "peak": "2026-10-06",
    "bottom": "2026-11-20",
-   "idxDd": -11.5,
-   "idxUp": 8.0,
+   "idxDd": -9.8,
+   "idxUp": 10.0,
    "verdict": "판단 보류",
    "k": 5,
-   "nNewHigh": 34,
-   "nhOutsideOld": 33
+   "nNewHigh": 35,
+   "nhOutsideOld": 34
   }
  ],
  "log": [
@@ -1124,7 +1204,7 @@
   "KOSPI universe from KRX 100",
   "KOSDAQ universe from KRX 150",
   "KOSPI tickers 100",
-  "KOSPI 0 / 100",
+  "no price 005930.KS",
   "KOSPI 25 / 100",
   "KOSPI 50 / 100",
   "KOSPI 75 / 100",

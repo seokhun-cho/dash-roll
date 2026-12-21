@@ -1,31 +1,32 @@
 {
  "ok": true,
  "version": 2,
- "at": "2026-12-18T22:05:13.369149Z",
+ "at": "2026-12-21T22:07:27.601747Z",
  "source": "Yahoo Finance (yfinance 1.9.0)",
  "summary": {
   "KOSPI": {
    "label": "코스피100",
-   "n": 99,
-   "median_r6m": -27.0,
+   "n": 100,
+   "median_r6m": -22.9,
    "count": {
-    "제외": 77,
-    "관찰": 10,
-    "턴어라운드": 10,
-    "상승추세": 2
+    "제외": 78,
+    "관찰": 8,
+    "턴어라운드": 12,
+    "초입": 1,
+    "상승추세": 1
    },
    "list": [
     {
-     "code": "028050",
-     "name": "삼성E&A",
-     "stage": "상승추세",
-     "grade": "B",
+     "code": "011200",
+     "name": "HMM",
+     "stage": "초입",
+     "grade": "C",
      "track": "대형",
      "tN": 7
     },
     {
-     "code": "008930",
-     "name": "한미사이언스",
+     "code": "028050",
+     "name": "삼성E&A",
      "stage": "상승추세",
      "grade": "B",
      "track": "대형",
@@ -104,6 +105,22 @@
      "tN": 2
     },
     {
+     "code": "000270",
+     "name": "기아",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "대형",
+     "tN": 1
+    },
+    {
+     "code": "005940",
+     "name": "NH투자증권",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "금융",
+     "tN": 1
+    },
+    {
      "code": "016360",
      "name": "삼성증권",
      "stage": "턴어라운드",
@@ -117,7 +134,7 @@
      "stage": "관찰",
      "grade": "A",
      "track": "금융",
-     "tN": 5
+     "tN": 6
     },
     {
      "code": "138040",
@@ -125,7 +142,7 @@
      "stage": "관찰",
      "grade": "A",
      "track": "금융",
-     "tN": 5
+     "tN": 6
     },
     {
      "code": "033780",
@@ -168,24 +185,8 @@
      "tN": 5
     },
     {
-     "code": "090430",
-     "name": "아모레퍼시픽",
-     "stage": "관찰",
-     "grade": "B",
-     "track": "대형",
-     "tN": 5
-    },
-    {
      "code": "018260",
      "name": "삼성에스디에스",
-     "stage": "관찰",
-     "grade": "C",
-     "track": "대형",
-     "tN": 6
-    },
-    {
-     "code": "011200",
-     "name": "HMM",
      "stage": "관찰",
      "grade": "C",
      "track": "대형",
@@ -193,28 +194,36 @@
     }
    ],
    "grades": {
-    "B": 34,
+    "B": 35,
     "A": 26,
     "C": 38,
     "판단불가": 1
    },
-   "asof": "2026-12-18"
+   "asof": "2026-12-21"
   },
   "KOSDAQ": {
    "label": "코스닥150",
    "n": 148,
-   "median_r6m": -22.2,
+   "median_r6m": -18.9,
    "count": {
-    "제외": 131,
+    "제외": 125,
     "상승추세": 5,
-    "관찰": 7,
-    "턴어라운드": 4,
-    "초입": 1
+    "턴어라운드": 7,
+    "관찰": 9,
+    "초입": 2
    },
    "list": [
     {
      "code": "036540",
      "name": "SFA반도체",
+     "stage": "초입",
+     "grade": "C",
+     "track": "성장",
+     "tN": 7
+    },
+    {
+     "code": "092870",
+     "name": "엑시콘",
      "stage": "초입",
      "grade": "C",
      "track": "성장",
@@ -229,11 +238,11 @@
      "tN": 7
     },
     {
-     "code": "263860",
-     "name": "지니언스",
+     "code": "031980",
+     "name": "피에스케이홀딩스",
      "stage": "상승추세",
-     "grade": "A",
-     "track": "성장",
+     "grade": "B",
+     "track": "대형",
      "tN": 7
     },
     {
@@ -253,8 +262,8 @@
      "tN": 7
     },
     {
-     "code": "092870",
-     "name": "엑시콘",
+     "code": "290550",
+     "name": "디케이티",
      "stage": "상승추세",
      "grade": "C",
      "track": "성장",
@@ -269,8 +278,40 @@
      "tN": 4
     },
     {
+     "code": "403870",
+     "name": "HPSP",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "성장",
+     "tN": 3
+    },
+    {
      "code": "347850",
      "name": "디앤디파마텍",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "성장",
+     "tN": 2
+    },
+    {
+     "code": "098460",
+     "name": "고영",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "성장",
+     "tN": 2
+    },
+    {
+     "code": "214150",
+     "name": "클래시스",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "성장",
+     "tN": 2
+    },
+    {
+     "code": "0009K0",
+     "name": "에임드바이오",
      "stage": "턴어라운드",
      "grade": "A",
      "track": "성장",
@@ -285,14 +326,6 @@
      "tN": 2
     },
     {
-     "code": "214150",
-     "name": "클래시스",
-     "stage": "턴어라운드",
-     "grade": "A",
-     "track": "성장",
-     "tN": 1
-    },
-    {
      "code": "328130",
      "name": "루닛",
      "stage": "관찰",
@@ -303,6 +336,14 @@
     {
      "code": "241710",
      "name": "코스메카코리아",
+     "stage": "관찰",
+     "grade": "B",
+     "track": "성장",
+     "tN": 6
+    },
+    {
+     "code": "356860",
+     "name": "티엘비",
      "stage": "관찰",
      "grade": "B",
      "track": "성장",
@@ -326,7 +367,7 @@
     },
     {
      "code": "086450",
-     "name": "동국제약",
+     "name": "DK센텔리안",
      "stage": "관찰",
      "grade": "C",
      "track": "성장",
@@ -341,8 +382,16 @@
      "tN": 5
     },
     {
-     "code": "122640",
-     "name": "예스티",
+     "code": "468530",
+     "name": "프로티나",
+     "stage": "관찰",
+     "grade": "C",
+     "track": "성장",
+     "tN": 5
+    },
+    {
+     "code": "064290",
+     "name": "인텍플러스",
      "stage": "관찰",
      "grade": "C",
      "track": "성장",
@@ -350,22 +399,22 @@
     }
    ],
    "grades": {
-    "C": 75,
-    "B": 52,
-    "A": 21
+    "C": 77,
+    "B": 51,
+    "A": 20
    },
-   "asof": "2026-12-18"
+   "asof": "2026-12-21"
   },
   "NDX": {
    "label": "나스닥100",
    "n": 100,
-   "median_r6m": -0.2,
+   "median_r6m": 0.7,
    "count": {
-    "관찰": 27,
-    "제외": 51,
-    "초입": 6,
-    "상승추세": 8,
-    "턴어라운드": 8
+    "관찰": 30,
+    "제외": 52,
+    "초입": 5,
+    "상승추세": 7,
+    "턴어라운드": 6
    },
    "list": [
     {
@@ -405,14 +454,6 @@
      "name": "Shopify",
      "stage": "초입",
      "grade": "B",
-     "track": "대형",
-     "tN": 7
-    },
-    {
-     "code": "ROP",
-     "name": "Roper",
-     "stage": "초입",
-     "grade": "C",
      "track": "대형",
      "tN": 7
     },
@@ -465,14 +506,6 @@
      "tN": 7
     },
     {
-     "code": "CCEP",
-     "name": "Coca-Cola Europacific",
-     "stage": "상승추세",
-     "grade": "B",
-     "track": "대형",
-     "tN": 7
-    },
-    {
      "code": "MRNA",
      "name": "Moderna",
      "stage": "상승추세",
@@ -497,36 +530,12 @@
      "tN": 4
     },
     {
-     "code": "ALAB",
-     "name": "Astera Labs",
-     "stage": "턴어라운드",
-     "grade": "A",
-     "track": "성장",
-     "tN": 4
-    },
-    {
-     "code": "CPRT",
-     "name": "Copart",
-     "stage": "턴어라운드",
-     "grade": "A",
-     "track": "대형",
-     "tN": 4
-    },
-    {
      "code": "APP",
      "name": "AppLovin",
      "stage": "턴어라운드",
      "grade": "A",
      "track": "대형",
      "tN": 3
-    },
-    {
-     "code": "KLAC",
-     "name": "KLA",
-     "stage": "턴어라운드",
-     "grade": "A",
-     "track": "대형",
-     "tN": 2
     },
     {
      "code": "HON",
@@ -543,6 +552,14 @@
      "grade": "A",
      "track": "대형",
      "tN": 2
+    },
+    {
+     "code": "NFLX",
+     "name": "Netflix",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "대형",
+     "tN": 1
     },
     {
      "code": "AAPL",
@@ -641,6 +658,14 @@
      "tN": 5
     },
     {
+     "code": "CPRT",
+     "name": "Copart",
+     "stage": "관찰",
+     "grade": "A",
+     "track": "대형",
+     "tN": 5
+    },
+    {
      "code": "TXN",
      "name": "Texas Instruments",
      "stage": "관찰",
@@ -665,8 +690,24 @@
      "tN": 6
     },
     {
+     "code": "SNPS",
+     "name": "Synopsys",
+     "stage": "관찰",
+     "grade": "B",
+     "track": "대형",
+     "tN": 6
+    },
+    {
      "code": "MPWR",
      "name": "Monolithic Power",
+     "stage": "관찰",
+     "grade": "B",
+     "track": "대형",
+     "tN": 6
+    },
+    {
+     "code": "CCEP",
+     "name": "Coca-Cola Europacific",
      "stage": "관찰",
      "grade": "B",
      "track": "대형",
@@ -689,14 +730,6 @@
      "tN": 5
     },
     {
-     "code": "SNPS",
-     "name": "Synopsys",
-     "stage": "관찰",
-     "grade": "B",
-     "track": "대형",
-     "tN": 5
-    },
-    {
      "code": "GEHC",
      "name": "GE HealthCare",
      "stage": "관찰",
@@ -713,16 +746,16 @@
      "tN": 5
     },
     {
-     "code": "SBUX",
-     "name": "Starbucks",
+     "code": "CSX",
+     "name": "CSX",
      "stage": "관찰",
      "grade": "C",
      "track": "대형",
      "tN": 6
     },
     {
-     "code": "CSX",
-     "name": "CSX",
+     "code": "ROP",
+     "name": "Roper",
      "stage": "관찰",
      "grade": "C",
      "track": "대형",
@@ -737,8 +770,16 @@
      "tN": 6
     },
     {
-     "code": "CMCSA",
-     "name": "Comcast",
+     "code": "TSLA",
+     "name": "Tesla",
+     "stage": "관찰",
+     "grade": "C",
+     "track": "대형",
+     "tN": 5
+    },
+    {
+     "code": "SBUX",
+     "name": "Starbucks",
      "stage": "관찰",
      "grade": "C",
      "track": "대형",
@@ -766,18 +807,18 @@
     "B": 39,
     "C": 23
    },
-   "asof": "2026-12-18"
+   "asof": "2026-12-21"
   },
   "NGX": {
    "label": "넥스트제너레이션100",
    "n": 98,
-   "median_r6m": 5.2,
+   "median_r6m": 5.5,
    "count": {
-    "제외": 50,
-    "초입": 10,
-    "관찰": 19,
-    "상승추세": 16,
-    "턴어라운드": 3
+    "제외": 52,
+    "초입": 11,
+    "관찰": 14,
+    "상승추세": 17,
+    "턴어라운드": 4
    },
    "list": [
     {
@@ -847,6 +888,14 @@
     {
      "code": "CDW",
      "name": "CDW Corporation",
+     "stage": "초입",
+     "grade": "C",
+     "track": "대형",
+     "tN": 7
+    },
+    {
+     "code": "BBIO",
+     "name": "BridgeBio Pharma Inc.",
      "stage": "초입",
      "grade": "C",
      "track": "대형",
@@ -933,11 +982,27 @@
      "tN": 7
     },
     {
+     "code": "GM",
+     "name": "General Motors Company",
+     "stage": "상승추세",
+     "grade": "C",
+     "track": "대형",
+     "tN": 7
+    },
+    {
      "code": "BIIB",
      "name": "Biogen Inc.",
      "stage": "상승추세",
      "grade": "C",
      "track": "대형",
+     "tN": 7
+    },
+    {
+     "code": "STRC",
+     "name": "Strategy Inc Variable Rate Series A Perp",
+     "stage": "상승추세",
+     "grade": "C",
+     "track": "성장",
      "tN": 7
     },
     {
@@ -981,12 +1046,12 @@
      "tN": 7
     },
     {
-     "code": "BBIO",
-     "name": "BridgeBio Pharma Inc.",
-     "stage": "상승추세",
-     "grade": "C",
+     "code": "ESLT",
+     "name": "Elbit Systems Ltd. Ordinary Shares",
+     "stage": "턴어라운드",
+     "grade": "A",
      "track": "대형",
-     "tN": 7
+     "tN": 4
     },
     {
      "code": "CASY",
@@ -1013,14 +1078,6 @@
      "tN": 1
     },
     {
-     "code": "ULTA",
-     "name": "Ulta Beauty Inc.",
-     "stage": "관찰",
-     "grade": "A",
-     "track": "대형",
-     "tN": 6
-    },
-    {
      "code": "FFIV",
      "name": "F5 Inc.",
      "stage": "관찰",
@@ -1029,16 +1086,8 @@
      "tN": 6
     },
     {
-     "code": "EBAY",
-     "name": "eBay Inc.",
-     "stage": "관찰",
-     "grade": "A",
-     "track": "대형",
-     "tN": 5
-    },
-    {
-     "code": "ESLT",
-     "name": "Elbit Systems Ltd. Ordinary Shares",
+     "code": "ULTA",
+     "name": "Ulta Beauty Inc.",
      "stage": "관찰",
      "grade": "A",
      "track": "대형",
@@ -1075,22 +1124,6 @@
      "grade": "B",
      "track": "대형",
      "tN": 5
-    },
-    {
-     "code": "GM",
-     "name": "General Motors Company",
-     "stage": "관찰",
-     "grade": "C",
-     "track": "대형",
-     "tN": 6
-    },
-    {
-     "code": "STRC",
-     "name": "Strategy Inc Variable Rate Series A Perp",
-     "stage": "관찰",
-     "grade": "C",
-     "track": "성장",
-     "tN": 6
     },
     {
      "code": "INSM",
@@ -1149,14 +1182,6 @@
      "tN": 5
     },
     {
-     "code": "RVMD",
-     "name": "Revolution Medicines Inc.",
-     "stage": "관찰",
-     "grade": "C",
-     "track": "대형",
-     "tN": 5
-    },
-    {
      "code": "STRF",
      "name": "Strategy Inc 10.00% Series A Perpetual S",
      "stage": "관찰",
@@ -1170,7 +1195,7 @@
     "B": 34,
     "C": 44
    },
-   "asof": "2026-12-18"
+   "asof": "2026-12-21"
   }
  },
  "leaders": [
@@ -1180,7 +1205,7 @@
    "peak": "2026-06-22",
    "bottom": "2026-11-25",
    "idxDd": -43.5,
-   "idxUp": 9.7,
+   "idxUp": 9.6,
    "verdict": "교체 진행",
    "k": 0,
    "nNewHigh": 10,
@@ -1191,10 +1216,10 @@
    "type": "meta",
    "peak": "2026-10-06",
    "bottom": "2026-11-20",
-   "idxDd": -9.8,
-   "idxUp": 10.0,
+   "idxDd": -9.4,
+   "idxUp": 10.6,
    "verdict": "판단 보류",
-   "k": 5,
+   "k": 4,
    "nNewHigh": 35,
    "nhOutsideOld": 34
   }
@@ -1204,7 +1229,7 @@
   "KOSPI universe from KRX 100",
   "KOSDAQ universe from KRX 150",
   "KOSPI tickers 100",
-  "no price 005930.KS",
+  "KOSPI 0 / 100",
   "KOSPI 25 / 100",
   "KOSPI 50 / 100",
   "KOSPI 75 / 100",

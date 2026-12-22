@@ -1,34 +1,49 @@
 {
  "ok": true,
  "version": 2,
- "at": "2026-12-21T22:07:27.601747Z",
+ "at": "2026-12-22T22:05:47.479716Z",
  "source": "Yahoo Finance (yfinance 1.9.0)",
  "summary": {
   "KOSPI": {
    "label": "코스피100",
    "n": 100,
-   "median_r6m": -22.9,
+   "median_r6m": -21.3,
    "count": {
-    "제외": 78,
-    "관찰": 8,
+    "제외": 77,
     "턴어라운드": 12,
-    "초입": 1,
-    "상승추세": 1
+    "관찰": 7,
+    "상승추세": 4
    },
    "list": [
-    {
-     "code": "011200",
-     "name": "HMM",
-     "stage": "초입",
-     "grade": "C",
-     "track": "대형",
-     "tN": 7
-    },
     {
      "code": "028050",
      "name": "삼성E&A",
      "stage": "상승추세",
      "grade": "B",
+     "track": "대형",
+     "tN": 7
+    },
+    {
+     "code": "003490",
+     "name": "대한항공",
+     "stage": "상승추세",
+     "grade": "B",
+     "track": "대형",
+     "tN": 7
+    },
+    {
+     "code": "018260",
+     "name": "삼성에스디에스",
+     "stage": "상승추세",
+     "grade": "C",
+     "track": "대형",
+     "tN": 7
+    },
+    {
+     "code": "011200",
+     "name": "HMM",
+     "stage": "상승추세",
+     "grade": "C",
      "track": "대형",
      "tN": 7
     },
@@ -73,6 +88,14 @@
      "tN": 3
     },
     {
+     "code": "207940",
+     "name": "삼성바이오로직스",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "대형",
+     "tN": 2
+    },
+    {
      "code": "267260",
      "name": "HD현대일렉트릭",
      "stage": "턴어라운드",
@@ -94,14 +117,6 @@
      "stage": "턴어라운드",
      "grade": "A",
      "track": "금융",
-     "tN": 2
-    },
-    {
-     "code": "062040",
-     "name": "산일전기",
-     "stage": "턴어라운드",
-     "grade": "A",
-     "track": "성장",
      "tN": 2
     },
     {
@@ -153,22 +168,6 @@
      "tN": 5
     },
     {
-     "code": "005830",
-     "name": "DB손해보험",
-     "stage": "관찰",
-     "grade": "A",
-     "track": "금융",
-     "tN": 5
-    },
-    {
-     "code": "003490",
-     "name": "대한항공",
-     "stage": "관찰",
-     "grade": "B",
-     "track": "대형",
-     "tN": 6
-    },
-    {
      "code": "021240",
      "name": "코웨이",
      "stage": "관찰",
@@ -185,12 +184,20 @@
      "tN": 5
     },
     {
-     "code": "018260",
-     "name": "삼성에스디에스",
+     "code": "443060",
+     "name": "HD현대마린솔루션",
      "stage": "관찰",
-     "grade": "C",
+     "grade": "B",
+     "track": "성장",
+     "tN": 5
+    },
+    {
+     "code": "090430",
+     "name": "아모레퍼시픽",
+     "stage": "관찰",
+     "grade": "B",
      "track": "대형",
-     "tN": 6
+     "tN": 5
     }
    ],
    "grades": {
@@ -199,28 +206,20 @@
     "C": 38,
     "판단불가": 1
    },
-   "asof": "2026-12-21"
+   "asof": "2026-12-22"
   },
   "KOSDAQ": {
    "label": "코스닥150",
    "n": 148,
-   "median_r6m": -18.9,
+   "median_r6m": -15.6,
    "count": {
-    "제외": 125,
-    "상승추세": 5,
-    "턴어라운드": 7,
-    "관찰": 9,
-    "초입": 2
+    "제외": 129,
+    "상승추세": 4,
+    "관찰": 10,
+    "턴어라운드": 4,
+    "초입": 1
    },
    "list": [
-    {
-     "code": "036540",
-     "name": "SFA반도체",
-     "stage": "초입",
-     "grade": "C",
-     "track": "성장",
-     "tN": 7
-    },
     {
      "code": "092870",
      "name": "엑시콘",
@@ -238,16 +237,16 @@
      "tN": 7
     },
     {
-     "code": "031980",
-     "name": "피에스케이홀딩스",
+     "code": "059090",
+     "name": "미코",
      "stage": "상승추세",
      "grade": "B",
-     "track": "대형",
+     "track": "성장",
      "tN": 7
     },
     {
-     "code": "059090",
-     "name": "미코",
+     "code": "456010",
+     "name": "아이씨티케이",
      "stage": "상승추세",
      "grade": "B",
      "track": "성장",
@@ -262,14 +261,6 @@
      "tN": 7
     },
     {
-     "code": "290550",
-     "name": "디케이티",
-     "stage": "상승추세",
-     "grade": "C",
-     "track": "성장",
-     "tN": 7
-    },
-    {
      "code": "083450",
      "name": "GST",
      "stage": "턴어라운드",
@@ -278,40 +269,8 @@
      "tN": 4
     },
     {
-     "code": "403870",
-     "name": "HPSP",
-     "stage": "턴어라운드",
-     "grade": "A",
-     "track": "성장",
-     "tN": 3
-    },
-    {
      "code": "347850",
      "name": "디앤디파마텍",
-     "stage": "턴어라운드",
-     "grade": "A",
-     "track": "성장",
-     "tN": 2
-    },
-    {
-     "code": "098460",
-     "name": "고영",
-     "stage": "턴어라운드",
-     "grade": "A",
-     "track": "성장",
-     "tN": 2
-    },
-    {
-     "code": "214150",
-     "name": "클래시스",
-     "stage": "턴어라운드",
-     "grade": "A",
-     "track": "성장",
-     "tN": 2
-    },
-    {
-     "code": "0009K0",
-     "name": "에임드바이오",
      "stage": "턴어라운드",
      "grade": "A",
      "track": "성장",
@@ -326,12 +285,28 @@
      "tN": 2
     },
     {
+     "code": "214150",
+     "name": "클래시스",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "성장",
+     "tN": 1
+    },
+    {
      "code": "328130",
      "name": "루닛",
      "stage": "관찰",
      "grade": "A",
      "track": "성장",
      "tN": 5
+    },
+    {
+     "code": "031980",
+     "name": "피에스케이홀딩스",
+     "stage": "관찰",
+     "grade": "B",
+     "track": "대형",
+     "tN": 6
     },
     {
      "code": "241710",
@@ -366,6 +341,14 @@
      "tN": 6
     },
     {
+     "code": "036540",
+     "name": "SFA반도체",
+     "stage": "관찰",
+     "grade": "C",
+     "track": "성장",
+     "tN": 6
+    },
+    {
      "code": "086450",
      "name": "DK센텔리안",
      "stage": "관찰",
@@ -388,35 +371,35 @@
      "grade": "C",
      "track": "성장",
      "tN": 5
-    },
-    {
-     "code": "064290",
-     "name": "인텍플러스",
-     "stage": "관찰",
-     "grade": "C",
-     "track": "성장",
-     "tN": 5
     }
    ],
    "grades": {
     "C": 77,
-    "B": 51,
-    "A": 20
+    "B": 52,
+    "A": 19
    },
-   "asof": "2026-12-21"
+   "asof": "2026-12-22"
   },
   "NDX": {
    "label": "나스닥100",
    "n": 100,
-   "median_r6m": 0.7,
+   "median_r6m": -1.8,
    "count": {
-    "관찰": 30,
-    "제외": 52,
-    "초입": 5,
-    "상승추세": 7,
-    "턴어라운드": 6
+    "관찰": 27,
+    "제외": 55,
+    "초입": 6,
+    "상승추세": 8,
+    "턴어라운드": 4
    },
    "list": [
+    {
+     "code": "META",
+     "name": "Meta",
+     "stage": "초입",
+     "grade": "A",
+     "track": "대형",
+     "tN": 7
+    },
     {
      "code": "CTAS",
      "name": "Cintas",
@@ -506,28 +489,20 @@
      "tN": 7
     },
     {
+     "code": "CCEP",
+     "name": "Coca-Cola Europacific",
+     "stage": "상승추세",
+     "grade": "B",
+     "track": "대형",
+     "tN": 7
+    },
+    {
      "code": "MRNA",
      "name": "Moderna",
      "stage": "상승추세",
      "grade": "C",
      "track": "대형",
      "tN": 7
-    },
-    {
-     "code": "CDNS",
-     "name": "Cadence",
-     "stage": "턴어라운드",
-     "grade": "A",
-     "track": "대형",
-     "tN": 4
-    },
-    {
-     "code": "ARM",
-     "name": "Arm",
-     "stage": "턴어라운드",
-     "grade": "A",
-     "track": "성장",
-     "tN": 4
     },
     {
      "code": "APP",
@@ -572,14 +547,6 @@
     {
      "code": "MSFT",
      "name": "Microsoft",
-     "stage": "관찰",
-     "grade": "A",
-     "track": "대형",
-     "tN": 6
-    },
-    {
-     "code": "META",
-     "name": "Meta",
      "stage": "관찰",
      "grade": "A",
      "track": "대형",
@@ -690,36 +657,12 @@
      "tN": 6
     },
     {
-     "code": "SNPS",
-     "name": "Synopsys",
-     "stage": "관찰",
-     "grade": "B",
-     "track": "대형",
-     "tN": 6
-    },
-    {
      "code": "MPWR",
      "name": "Monolithic Power",
      "stage": "관찰",
      "grade": "B",
      "track": "대형",
      "tN": 6
-    },
-    {
-     "code": "CCEP",
-     "name": "Coca-Cola Europacific",
-     "stage": "관찰",
-     "grade": "B",
-     "track": "대형",
-     "tN": 6
-    },
-    {
-     "code": "AMD",
-     "name": "AMD",
-     "stage": "관찰",
-     "grade": "B",
-     "track": "대형",
-     "tN": 5
     },
     {
      "code": "VRTX",
@@ -744,6 +687,14 @@
      "grade": "B",
      "track": "대형",
      "tN": 5
+    },
+    {
+     "code": "SBUX",
+     "name": "Starbucks",
+     "stage": "관찰",
+     "grade": "C",
+     "track": "대형",
+     "tN": 6
     },
     {
      "code": "CSX",
@@ -778,8 +729,8 @@
      "tN": 5
     },
     {
-     "code": "SBUX",
-     "name": "Starbucks",
+     "code": "CMCSA",
+     "name": "Comcast",
      "stage": "관찰",
      "grade": "C",
      "track": "대형",
@@ -807,18 +758,18 @@
     "B": 39,
     "C": 23
    },
-   "asof": "2026-12-21"
+   "asof": "2026-12-22"
   },
   "NGX": {
    "label": "넥스트제너레이션100",
    "n": 98,
-   "median_r6m": 5.5,
+   "median_r6m": 7.9,
    "count": {
-    "제외": 52,
+    "제외": 51,
     "초입": 11,
-    "관찰": 14,
-    "상승추세": 17,
-    "턴어라운드": 4
+    "관찰": 15,
+    "상승추세": 16,
+    "턴어라운드": 5
    },
    "list": [
     {
@@ -982,14 +933,6 @@
      "tN": 7
     },
     {
-     "code": "GM",
-     "name": "General Motors Company",
-     "stage": "상승추세",
-     "grade": "C",
-     "track": "대형",
-     "tN": 7
-    },
-    {
      "code": "BIIB",
      "name": "Biogen Inc.",
      "stage": "상승추세",
@@ -1062,6 +1005,14 @@
      "tN": 4
     },
     {
+     "code": "JD",
+     "name": "JD.com Inc. American Depositary Shares",
+     "stage": "턴어라운드",
+     "grade": "A",
+     "track": "대형",
+     "tN": 2
+    },
+    {
      "code": "WWD",
      "name": "Woodward Inc.",
      "stage": "턴어라운드",
@@ -1086,6 +1037,14 @@
      "tN": 6
     },
     {
+     "code": "EBAY",
+     "name": "eBay Inc.",
+     "stage": "관찰",
+     "grade": "A",
+     "track": "대형",
+     "tN": 5
+    },
+    {
      "code": "ULTA",
      "name": "Ulta Beauty Inc.",
      "stage": "관찰",
@@ -1096,14 +1055,6 @@
     {
      "code": "RPRX",
      "name": "Royalty Pharma plc ",
-     "stage": "관찰",
-     "grade": "B",
-     "track": "대형",
-     "tN": 6
-    },
-    {
-     "code": "INCY",
-     "name": "Incyte Corp.",
      "stage": "관찰",
      "grade": "B",
      "track": "대형",
@@ -1126,6 +1077,14 @@
      "tN": 5
     },
     {
+     "code": "GM",
+     "name": "General Motors Company",
+     "stage": "관찰",
+     "grade": "C",
+     "track": "대형",
+     "tN": 6
+    },
+    {
      "code": "INSM",
      "name": "Insmed Incorporated",
      "stage": "관찰",
@@ -1136,14 +1095,6 @@
     {
      "code": "LSCC",
      "name": "Lattice Semiconductor Corporation",
-     "stage": "관찰",
-     "grade": "C",
-     "track": "대형",
-     "tN": 6
-    },
-    {
-     "code": "ENTG",
-     "name": "Entegris Inc.",
      "stage": "관찰",
      "grade": "C",
      "track": "대형",
@@ -1188,6 +1139,14 @@
      "grade": "C",
      "track": "성장",
      "tN": 5
+    },
+    {
+     "code": "ENTG",
+     "name": "Entegris Inc.",
+     "stage": "관찰",
+     "grade": "C",
+     "track": "대형",
+     "tN": 5
     }
    ],
    "grades": {
@@ -1195,7 +1154,7 @@
     "B": 34,
     "C": 44
    },
-   "asof": "2026-12-21"
+   "asof": "2026-12-22"
   }
  },
  "leaders": [
@@ -1204,8 +1163,8 @@
    "type": "meta",
    "peak": "2026-06-22",
    "bottom": "2026-11-25",
-   "idxDd": -43.5,
-   "idxUp": 9.6,
+   "idxDd": -42.0,
+   "idxUp": 12.6,
    "verdict": "교체 진행",
    "k": 0,
    "nNewHigh": 10,
@@ -1216,12 +1175,12 @@
    "type": "meta",
    "peak": "2026-10-06",
    "bottom": "2026-11-20",
-   "idxDd": -9.4,
-   "idxUp": 10.6,
+   "idxDd": -10.3,
+   "idxUp": 9.4,
    "verdict": "판단 보류",
    "k": 4,
-   "nNewHigh": 35,
-   "nhOutsideOld": 34
+   "nNewHigh": 36,
+   "nhOutsideOld": 35
   }
  ],
  "log": [
@@ -1238,8 +1197,8 @@
   "KOSDAQ 25 / 150",
   "KOSDAQ 50 / 150",
   "KOSDAQ 75 / 150",
-  "KOSDAQ 100 / 150",
   "too short 0091L0.KQ",
+  "KOSDAQ 100 / 150",
   "KOSDAQ 125 / 150",
   "too short 0158S0.KQ",
   "NDX tickers 100",

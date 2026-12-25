@@ -1,18 +1,18 @@
 {
  "ok": true,
  "version": 2,
- "at": "2026-12-24T22:10:33.929955Z",
+ "at": "2026-12-25T22:03:13.910657Z",
  "source": "Yahoo Finance (yfinance 1.9.0)",
  "summary": {
   "KOSPI": {
    "label": "코스피100",
-   "n": 99,
-   "median_r6m": -10.6,
+   "n": 100,
+   "median_r6m": -10.3,
    "count": {
     "제외": 75,
     "턴어라운드": 12,
     "관찰": 8,
-    "상승추세": 4
+    "상승추세": 5
    },
    "list": [
     {
@@ -42,6 +42,14 @@
     {
      "code": "018260",
      "name": "삼성에스디에스",
+     "stage": "상승추세",
+     "grade": "C",
+     "track": "대형",
+     "tN": 7
+    },
+    {
+     "code": "011200",
+     "name": "HMM",
      "stage": "상승추세",
      "grade": "C",
      "track": "대형",
@@ -211,7 +219,7 @@
    "grades": {
     "B": 36,
     "A": 26,
-    "C": 36,
+    "C": 37,
     "판단불가": 1
    },
    "asof": "2026-12-24"
@@ -1163,12 +1171,12 @@
    "type": "meta",
    "peak": "2026-06-22",
    "bottom": "2026-11-25",
-   "idxDd": -42.7,
-   "idxUp": 11.2,
+   "idxDd": -42.4,
+   "idxUp": 11.7,
    "verdict": "교체 진행",
    "k": 0,
-   "nNewHigh": 10,
-   "nhOutsideOld": 10
+   "nNewHigh": 11,
+   "nhOutsideOld": 11
   },
   {
    "region": "US",
@@ -1190,7 +1198,6 @@
   "KOSPI tickers 100",
   "KOSPI 0 / 100",
   "KOSPI 25 / 100",
-  "no price 011200.KS",
   "KOSPI 50 / 100",
   "KOSPI 75 / 100",
   "KOSDAQ tickers 150",
